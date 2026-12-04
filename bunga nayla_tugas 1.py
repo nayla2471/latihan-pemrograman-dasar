@@ -1,3 +1,4 @@
+
 # a. Membuat list (kursi 1-5 = index 0-4)
 penumpang = ["William", "Kate", "Anderson", "Jame", "Mady"]
 print("a:", penumpang)
